@@ -1,0 +1,359 @@
+/*Design Tokens*/
+:root {
+    --brand-maroon: #4d1d18;
+    --brand-burnt-red: #87423c;
+    --brand-gray: #555;   
+    --brand-light-gray:  #cccecd; 
+    --brand-white: #FFFFFF;
+}
+
+/* Browser Reset*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Helvetica, Calibri, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--brand-maroon);
+    background: var(--brand-white);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Page Header*/
+#PageHeader {
+    background-color: var(--brand-light-gray);
+    padding: 10px;
+    align-items: flex-end;
+    display: flex;
+    justify-content: space-between;    
+}
+
+#PageHeader a:link,
+#PageHeader a:visited {
+    border-radius: 4px;
+    color: var(--brand-maroon);
+    display: block;
+    padding: 10px 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+#PageHeader a:hover,
+#PageHeader a:active {
+    color: var(--brand-gray);
+}
+
+#PageHeader .current a {
+    background-color: var(--brand-maroon);
+    color: var(--brand-light-gray);
+}
+
+#PageHeader a:focus {
+    outline: 2px solid currentColor;    
+}
+
+/*Page Banner*/
+#PageBanner {
+    background-color: var(--brand-maroon);
+    background-image: url(../images/beach-banner.jpg);
+    height: 320px;
+    max-width: 1200px;
+    background-size: cover;
+    background-position: center;
+    margin: 20px auto;
+}
+
+/*Page Container*/
+#PageContainer {
+    display: flex;   
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+#PageMain {
+    flex-grow: 1;
+    padding: 25px;
+}
+
+#PageAside {
+    flex-basis: 250px;
+    flex-shrink: 0;
+    padding: 25px;
+    background-color: var(--brand-light-gray);
+}
+
+/* Page Footer*/
+#PageFooter {
+    color: var(--brand-burnt-red);
+    padding: 24px;
+    display: flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    border-top: 2px solid var(--brand-light-gray);
+    margin-top: 20px;
+}
+
+.social-media {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 12px;
+}
+
+#PageFooter a:link,
+#PageFooter a:visited {
+    color: var(--brand-burnt-red);
+    text-decoration: underline;
+}
+
+#PageFooter a:hover,
+#PageFooter a:active {
+    color: var(--brand-gray);
+    text-decoration: none;
+}
+
+.horizontal-menu ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+}
+
+.horizontal-menu ul li {
+    display: block;
+}
+
+/* Typography */
+
+.typography h1{
+    margin-bottom: 5px;
+    font-size: 36px;
+    color: var(--brand-burnt-red); 
+}
+
+.typography h2,
+.typography h3,
+.typography h4,
+.typography h5,
+.typography h6 {
+    margin-bottom: 5px;
+    color: var(--brand-maroon);
+    font-size: 24px;
+    line-height: 1.25;
+    border-bottom: 1px solid var(--brand-maroon);
+}
+
+.typography p {
+    line-height: 150%;
+    margin-bottom: 15px;
+}
+
+.typography ul {
+    padding-left: 20px;
+    margin-bottom: 16px;
+}
+
+.typography ul li {
+    margin-bottom: 15px;
+}
+
+.typography dl dt {
+    font-weight: bold;
+}
+.typography dl dd {
+    margin-bottom: 15px;
+}
+
+.typography button {
+    background: var(--brand-burnt-red);
+    color: var(--brand-white);
+    border-width: 0;
+    border-radius: 4px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.typography button:hover,
+.typography button:active {
+    background: var(--brand-maroon);
+}
+
+.typography a:link,
+.typography a:visited {
+    color: var(--brand-burnt-red);
+    text-decoration: underline;
+}
+.typography a:hover,
+.typography a:active {
+    color: var(--brand-gray);
+    text-decoration: none;
+}
+
+.typography blockquote {
+    margin-top: 15px;
+    padding-left: 15px;
+    font-style: italic;
+    border-left: 4px solid color-mix(in srgb, var(--brand-maroon) 30%, transparent);
+}
+
+.typography .float-right {
+    float: right;
+    margin: 0 0 15px 20px;
+    max-width: 45%;
+}
+
+.typography .float-left {
+    float: left;
+    margin: 0 20px 15px 0px;
+    max-width: 45%;
+}
+
+.typography figcaption {
+    font-size: 14px;
+    font-style: italic;
+    color: #666;
+    padding-top: 5px;
+}
+
+.typography div,
+.typography section {
+        clear: both;
+}
+
+/* Table */
+.typography table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.typography th,
+.typography td {
+    text-align: left;
+    padding: 8px;
+    border: 1px solid var(--brand-maroon);
+}
+
+.typography th {
+    background-color: var(--brand-burnt-red);
+    color: var(--brand-white);
+}
+
+/*Card Wrapper*/
+.typography .card-wrapper {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.typography .card {
+    padding: 10px 0;
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: calc(33.333% - 15px);
+    text-align: center;
+}
+
+.typography .card img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* Form Styling*/
+form {
+    background: var(--brand-light-gray);
+    border: 1px solid var(--brand-maroon);
+    padding: 15px 20px;
+
+}
+
+form > div {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form select,
+form textarea {
+    font-size: 16px;
+    padding: 8px;
+    font-family: Helvetica, Calibri, sans-serif;
+}
+
+form > div.inline-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+form > div.inline-row label {
+    flex: 0 0 150px;
+    padding-right: 10px;
+}
+
+form > div.inline-row input {
+    flex: 1 1 auto;
+
+}
+
+form input[type="submit"] {
+    background: var(--brand-burnt-red);
+    color: var(--brand-white);
+    border-width: 0;
+    border-radius: 4px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover,
+form input[type="submit"]:active {
+    background: var(--brand-maroon);
+}
+
+@media print {
+
+    #PageHeader,
+    #PageBanner,
+    #PageFooter,
+    #EnquiryForm,
+    figure,
+    button,
+    .pet-friendly-hide {
+        display: none;
+    }
+
+    #PageContainer {
+        flex-direction: column;
+    }
+
+    #PageMain,
+    #PageAside {
+        padding: 0;
+    }
+
+    .typography th {
+        color: var(--brand-maroon);
+    }
+
+}
