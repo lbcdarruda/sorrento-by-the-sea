@@ -222,6 +222,26 @@ img {
     max-width: 45%;
 }
 
+/* Apartment Gallery */
+
+.typography .gallery {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    clear: both;
+}
+
+.typography .gallery figure {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+}
+
+.typography .gallery img {
+    width: 100%;
+    height: auto;
+}
+
 .typography figcaption {
     font-size: 14px;
     font-style: italic;
@@ -354,6 +374,128 @@ form input[type="submit"]:active {
 
     .typography th {
         color: var(--brand-maroon);
+    }
+
+}
+
+/* Responsive Layout */
+
+@media screen and (max-width: 600px) {
+
+    /* Page Header */
+    #PageHeader {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    /* Navigation Menu */
+    .horizontal-menu ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .horizontal-menu ul li {
+        width: 100%;
+    }
+
+    .horizontal-menu a {
+        display: block;
+        padding: 10px;
+    }
+
+    /* Page Banner */
+    #PageBanner {
+        height: 180px;
+        margin: 10px 0;
+    }
+
+    /* Page Container */
+    #PageContainer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Main Content */
+    #PageMain {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Aside */
+    #PageAside {
+        width: 100%;
+        flex-basis: auto;
+        padding: 15px;
+    }
+
+    /* Page Footer */
+    #PageFooter {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .social-media {
+        justify-content: flex-start;
+    }
+
+    /* Responsive Table */
+
+    .typography table {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px 0;
+        font-size: 14px;
+    }
+
+    .typography th,
+    .typography td {
+        padding: 6px;
+        overflow-wrap: break-word;
+    }
+
+    /* Responsive Cards */
+    .typography .card {
+        flex-basis: 100%;
+    }
+
+    /* Responsive Form */
+
+    form {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    form > div {
+        width: 100%;
+        min-width: 0;
+    }
+
+    form input,
+    form select,
+    form textarea {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* Responsive Inline Form Fields */
+
+    form > div.inline-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form > div.inline-row label {
+        flex: none;
+        padding-right: 0;
+    }
+
+    form > div.inline-row input {
+        flex: none;
+        width: 100%;
     }
 
 }
